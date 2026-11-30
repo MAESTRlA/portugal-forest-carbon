@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project data: large rasters/vectors stay local and are never committed.
+# Ignore everything inside data/ except its README (which documents the sources).
+/data/*
+!/data/README.md

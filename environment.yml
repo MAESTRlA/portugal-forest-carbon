@@ -1,0 +1,12 @@
+name: forestcarbon
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - xarray
+  - rioxarray
+  - rasterio
+  - matplotlib
+  - geopandas
+  - jupyterlab
+  - pip

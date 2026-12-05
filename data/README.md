@@ -12,4 +12,4 @@ v7.0, year 2024, tiles N40W010 + N50W010, downloaded 2026-12-03. Santoro, M.; Ca
 
 Mainland Portugal border: https://geodata.ucdavis.edu/gadm/gadm4.1/gpkg/gadm41_PRT.gpkg
 
-
+GADM v4.1, level 0, downloaded 2026-12-05

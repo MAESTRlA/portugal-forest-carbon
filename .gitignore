@@ -226,3 +226,5 @@ __marimo__/
 # Ignore everything inside data/ except its README (which documents the sources).
 /data/*
 !/data/README.md
+# Small hand-made parameter tables (e.g. root-to-shoot ratios) ARE committed.
+!/data/params/

@@ -13,3 +13,9 @@ v7.0, year 2024, tiles N40W010 + N50W010, downloaded 2026-12-03. Santoro, M.; Ca
 Mainland Portugal border: https://geodata.ucdavis.edu/gadm/gadm4.1/gpkg/gadm41_PRT.gpkg
 
 GADM v4.1, level 0, downloaded 2026-12-05
+
+COS2025v1, Series 2, DGT, CC BY 4.0, downloaded 2026-12-06: https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/2034ca91-1752-44e6-b1b0-74146640fcfc
+
+### methods
+
+COS2025v1 because it's the closest year and its Series 2 classification matches the Natinal Forest Inventory (IFN)

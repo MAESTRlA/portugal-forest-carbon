@@ -21,3 +21,5 @@ APA NFAP 2021-2025 (rev. Jan 2020), Table 9; values from PT NIR 2018 section 6.1
 ### methods
 
 COS2025v1 because it's the closest year and its Series 2 classification matches the Natinal Forest Inventory (IFN)
+
+forest = COS2025 classes 4 + 5

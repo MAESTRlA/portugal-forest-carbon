@@ -1,0 +1,28 @@
+species,agb_min,agb_max,root_shoot,ipcc_category,notes
+pinheiro bravo,0,50,0.40,temperate conifer,
+pinheiro bravo,50,150,0.29,temperate conifer,
+pinheiro bravo,150,inf,0.20,temperate conifer,
+pinheiro manso,0,50,0.40,temperate conifer,
+pinheiro manso,50,150,0.29,temperate conifer,
+pinheiro manso,150,inf,0.20,temperate conifer,
+outras resinosas,0,50,0.40,temperate conifer,
+outras resinosas,50,150,0.29,temperate conifer,
+outras resinosas,150,inf,0.20,temperate conifer,
+eucalipto,0,50,0.44,eucalyptus plantation,
+eucalipto,50,150,0.28,eucalyptus plantation,
+eucalipto,150,inf,0.20,eucalyptus plantation,
+sobreiro,0,inf,0.30,Quercus spp.,IPCC gives only AGB>70; used for all AGB
+azinheira,0,inf,0.30,Quercus spp.,IPCC gives only AGB>70; used for all AGB
+outros carvalhos,0,inf,0.30,Quercus spp.,IPCC gives only AGB>70; used for all AGB
+castanheiro,0,75,0.46,other broadleaf,
+castanheiro,75,150,0.23,other broadleaf,
+castanheiro,150,inf,0.24,other broadleaf,
+alfarrobeira,0,75,0.46,other broadleaf,
+alfarrobeira,75,150,0.23,other broadleaf,
+alfarrobeira,150,inf,0.24,other broadleaf,
+acácias,0,75,0.46,other broadleaf,
+acácias,75,150,0.23,other broadleaf,
+acácias,150,inf,0.24,other broadleaf,
+outras folhosas,0,75,0.46,other broadleaf,
+outras folhosas,75,150,0.23,other broadleaf,
+outras folhosas,150,inf,0.24,other broadleaf,
